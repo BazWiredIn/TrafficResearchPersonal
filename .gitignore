@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Output files
+*.png
+*.pdf
+results_*.png
+
+# SUMO temp files
+/tmp/ring_road_*/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
